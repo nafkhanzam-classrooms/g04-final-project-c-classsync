@@ -4,8 +4,8 @@
 ## Anggota Kelompok
 | Nama           | NRP        | Kelas     |
 | ---            | ---        | ----------|
-|                |            |           |
-|                |            |           |
+| Izzudin Ali Akbari | 5025231313 | C |
+| Riyannizaar Dwi Amarullah | 5025241121 | C |
 
 ## Link Youtube (Unlisted)
 ```
